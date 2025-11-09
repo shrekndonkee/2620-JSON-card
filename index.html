@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+
+    <title>Elite Aircrafts</title>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <div class="">
+   <header class="grid grid-cols-[auto_44px_44px] p-2 gap-2 border-b">
+    <div class="flex items-center">
+    <img src="images/safetravels_logo.svg" alt="Safe Logo" width="80" height="45">
+<h1 class="text-2xl font-bold">Elite Aircrafts</h1>
+    </div>
+    <a class="w-11 h-11 flex justify-around" href="#"><img class="w-4" src="images/person-circle.svg"></a>
+    <a class="w-11 h-11 flex justify-around" href="#"><img class="w-4" src="images/bag.svg"></a>
+   </header>
+    <nav class="bg-gray-200">
+<ul class="flex flex-col sm:flex-row sm:border-b">
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white  ">Home</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white text-blue-950">Aircrafts</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white ">Cart</a>
+</li>
+
+<li class="border-b border-black-300 sm:border-b-0">
+<a href="" class="block py-2 px-3 hover:bg-white">Profile</a>
+</li>
+</ul>
+    </nav>
+    <main class="flex-grow  mx-auto ">
+
+
+<h2 class="text-2xl text-blue-950 px-2 font-semibold py-5">Aircrafts</h2>
+
+
+<section id="cards" class="grid sm:grid-cols-2 lg:grid-cols-3 max-w-screen-xl mx-auto p-2 gap-5">
+
+</section>
+
+        
+    </main>
+    </div>
+    <footer class="bg-black text-white text-center p-2 mt-auto">©<span id="year"></span> Alan Martinez-Diaz • DWDD 2620</footer>
+  </body>
+  <script src="scripts.js" type="module"></script>
+  <script>
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</html>

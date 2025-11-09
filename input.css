@@ -1,0 +1,39 @@
+
+    @import "tailwindcss";
+    @config "./tailwind.config.js";
+
+.card1 img {
+  @apply w-full h-60 object-cover;
+}
+
+.card1 {
+  @apply bg-white rounded-2xl shadow-lg ;
+}
+
+.card1 h2 {
+  @apply text-center  font-bold  p-2;
+}
+
+.mysize {
+  @apply text-center font-light;
+}
+
+.card1 p{
+  @apply p-4 text-justify;
+}
+
+.mycost{
+  @apply p-4 font-semibold;
+}
+
+.mybuttons{
+  @apply flex justify-center gap-6 p-4 ;
+}
+
+.mybuttons a.btn1{
+  @apply bg-blue-500 text-white font-bold py-2 px-4 hover:bg-blue-700 rounded-full transition-transform duration-150 ease-in-out hover:translate-y-[1px];
+}
+
+.mybuttons a.btn2{
+  @apply bg-red-500 text-white font-bold py-2 px-4 hover:bg-red-700 rounded-full transition-transform duration-150 ease-in-out hover:translate-y-[1px];
+}
